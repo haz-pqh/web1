@@ -1,0 +1,6 @@
+{
+  "name": "Apex Horizon University",
+  "description": "A modern, state-of-the-art university web application featuring interactive degree program discovery, campus 3D virtual tour, AI Admissions & Program Advisor, student life showcase, and upcoming campus events.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
